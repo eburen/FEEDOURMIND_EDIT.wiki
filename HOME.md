@@ -1,5 +1,3 @@
-# WELCOME
+<h1>WELCOME</h1>
 
-## TUTORIAL
-> 1. [STEP BY STEP TO IMPORT DATABASE](#)
-> 2. [Generate Token](#)
+<h3>TUTORIAL</h3>
