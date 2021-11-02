@@ -1,3 +1,0 @@
-<h1>WELCOME</h1>
-
-<h3>TUTORIAL</h3>
